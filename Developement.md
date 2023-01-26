@@ -3,4 +3,9 @@ Critical to this project is the wheels_drive_node and the wheels_cmd topic. This
  
 The dev cycle is summarized by the following commands:
 
-...
+ * On a local machine
+   * To build locally: `dts devel build -f` 
+   * To run locally: `dts devel run`
+ * On a duckiebot, MY_ROBOT
+   * To build: `dts devel build -f -H MY_ROBOT.local`
+   * To run: `dts devel run -H MY_ROBOT.local`
