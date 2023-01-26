@@ -34,6 +34,6 @@ flowchart LR
     subgraph control
     ppc[Pure Pursuit Controller]
     end
-
-
 ```
+
+Where the wheel encoder node will just find out how much the wheel has turned, The IMU is not yet integrated, and the odometry node is trying to figure out how the robot has moved since the last point. For now it will just act as a pass thru for wheel encoder node, but will take IMU into account at some point
