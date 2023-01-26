@@ -5,3 +5,5 @@ Our current architecture plan is to provide an interface where we will allow an 
 
 This functionality is not yet implemented, and we are currently working on the following:
 * Simple motion of the bot
+* Write a node to set wheel speed (PID speed control loop)
+* Wheel odometry node
