@@ -7,3 +7,33 @@ This functionality is not yet implemented, and we are currently working on the f
 * Simple motion of the bot
 * Write a node to set wheel speed (PID speed control loop)
 * Wheel odometry node
+
+Here is a simple flow chart:
+
+
+***
+```mermaid
+---
+title: Motion Planning
+---
+flowchart LR
+
+
+    odo -- odo_estimate ---> spn
+    spn -- trajectory --> ppc
+
+    subgraph perception
+    imu[IMU]-- some topic ---> odo[Odometry]
+    wenc[Wheel Encoder]-- some other topic---> odo
+    end
+
+    subgraph planning
+    spn[some planning node]
+    end
+
+    subgraph control
+    ppc[Pure Pursuit Controller]
+    end
+
+
+```
