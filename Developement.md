@@ -2,7 +2,7 @@ Critical to this project is the wheels_drive_node and the wheels_cmd topic. This
 
  
 The dev cycle is summarized by the following commands:
-
+Building and running (stolen from [this documentation](https://docs.duckietown.org/daffy/duckietown-robotics-development/out/dt_infrastructure.html)):
  * On a local machine
    * To build locally: `dts devel build -f` 
    * To run locally: `dts devel run`
