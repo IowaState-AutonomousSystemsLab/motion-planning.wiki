@@ -38,4 +38,11 @@ flowchart LR
     end
 ```
 
-Where the wheel encoder node will just find out how much the wheel has turned, The IMU is not yet integrated, and the odometry node is trying to figure out how the robot has moved since the last point. For now it will just act as a pass thru for wheel encoder node, but will take IMU into account at some point
+Where:
+* OdometryEncoder:
+  * takes input from the motor ticks, which are already implemented nodes. It uses this to figure out how much the wheel has turned.
+  * publishes the necessary parameters for use in an integration with the Odometry node
+* IMU:
+  * not yet integrated, but should be updated by duckietown
+* Odometry
+  * tries to figure out how the robot has moved since the last point. This For now it will just act as a pass thru for wheel encoder node, but will take IMU into account at some point, which will use a Kalman Filter
