@@ -21,6 +21,8 @@ flowchart LR
 
     odo -- odo_estimate ---> spn
     spn -- trajectory --> ppc
+    lwenc[left_wheel_encoder_node] -- tick --> wenc
+    rwenc[right_wheel_encoder_node] -- tick --> wenc
 
     subgraph perception
     imu[IMU]-- some topic ---> odo[Odometry]
