@@ -24,7 +24,7 @@ flowchart LR
 
     subgraph perception
     imu[IMU]-- some topic ---> odo[Odometry]
-    wenc[Wheel Encoder]-- some other topic---> odo
+    wenc[OdometryEncoder]-- some other topic---> odo
     end
 
     subgraph planning
