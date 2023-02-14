@@ -11,3 +11,7 @@ Building and running (stolen from [this documentation](https://docs.duckietown.o
  * On a duckiebot, MY_ROBOT
    * To build: `dts devel build -f -H MY_ROBOT.local`
    * To run: `dts devel run -H MY_ROBOT.local`
+
+Useful commands: 
+  * `dts duckiebot keyboard_control MY_ROBOT`
+  * `dts start_gui_tools MY_ROBOT`
